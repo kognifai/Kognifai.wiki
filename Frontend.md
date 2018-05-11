@@ -1,0 +1,1 @@
+After a successful deployment, you can open the application in the browser. The user interface of the application of the application can be viewed in the form of Portal as a front end that allows users to access the application and add external services or application developed by third party developers. 

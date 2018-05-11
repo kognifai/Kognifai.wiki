@@ -1,0 +1,3 @@
+The Module Installer is a command line tool that provides management capabilities for the kognifai module catalog. It can be used during development, as part of a build process or as part of the installation process for an application. Internally Module Installer uses the existing Module endpoint on kognifai server to perform the supported operations.
+
+![](https://github.com/chrisjohn727/sample/blob/master/images/Module%20Installer.png)

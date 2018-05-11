@@ -1,4 +1,4 @@
-**Installation and Deployment of Application Framework**
+**Application Framework**
 
 * [[ Home ]]
 * [[ Install and Deploy Platform Application ]]

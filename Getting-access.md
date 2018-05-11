@@ -1,0 +1,1 @@
+Access to all of the Poseidon applications is provided by the Portal. The Portal has customized user and role-based application views, user authentication and login access. You can easily add 3rd party applications if the end user or active role has given access to the functionality.

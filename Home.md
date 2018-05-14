@@ -1,7 +1,5 @@
 
-**Welcome to KONGSBERG kognifai Application Framework.**
-
-The Application Framework provides powerful and flexible capabilities for reading, and presenting asset performance data between remote locations in a secure environment.
+**Welcome to KONGSBERG Kognifai Application Framework.**
 
 In this Wiki page, you will find information on how to install and configure the Application Framework.
 

@@ -1,7 +1,7 @@
 The user settings framework service allows reading and storing user-specific settings based on application key (id), setting name and a JSON data object. For example, the application framework Favorites repository uses the user settings service to store and read user favorites configuration and load it on the home page of the portal.
 The diagram shows where the User Settings Service is located and how it is being accessed.
 
-![](https://github.com/chrisjohn727/sample/blob/master/images/User%20settings%20diagram.png)
+![](https://github.com/kognifai/Kognifai/blob/master/images/User%20Settings.png)
 
 Example usage
 

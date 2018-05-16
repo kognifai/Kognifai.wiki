@@ -1,4 +1,4 @@
-**Application Framework**
+**Kognifai**
 
 * [[ Home ]]
 * [[ Install and Deploy Platform Application ]]

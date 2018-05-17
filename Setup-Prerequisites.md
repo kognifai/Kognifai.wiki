@@ -1,5 +1,5 @@
 In the **Check Setup Prerequisites** tab, you can view the status for each prerequisite items. See the following image: 
-![](https://github.com/chrisjohn727/sample/blob/master/images/Check%20setup%20prerequisites.png)
+![](https://github.com/kognifai/Kognifai/blob/master/images/Check%20setup%20prerequisites.png)
 
 You can also check the status manually by clicking on **Check** button at the bottom of the screen.
  

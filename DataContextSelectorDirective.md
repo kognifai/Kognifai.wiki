@@ -14,7 +14,8 @@ It has these attributes:
 </selector-data-context>
 ```
 The selector example above will generate this UI:
-![](https://github.com/chrisjohn727/sample/blob/master/images/HKLD_AVG.png)
+
+![](https://github.com/kognifai/Kognifai/blob/master/images/HKLD_AVG.png)
 
 Usage and Examples
 

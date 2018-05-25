@@ -1,1 +1,0 @@
-The following section walks you through various services offered by Application framework. These articles are intended for advanced users who are able to create applications and widgets using platform application and now want to explore more. The services that are useful in your development process are described below:
